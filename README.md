@@ -255,3 +255,7 @@ model's assumptions were stale. The design decisions are mine: the Store-interfa
 that makes the services testable, the permission policy as pure functions shared by
 client and server, the activity trail inside the service, and the account-enumeration-safe
 login
+
+---
+
+A [personal project](https://ramyaventures.in/projects/leadnest) of [Harsh Bajpai](https://ramyaventures.in/people/harsh), co-founder of [Ramya Ventures Private Limited](https://ramyaventures.in).
